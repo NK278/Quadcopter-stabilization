@@ -27,7 +27,7 @@ This project stabilizes a planar quadcopter in:
 
 * **Horizontal position** ( x )
 * **Altitude** ( y )
-* **Pitch angle** ( \phi )
+* **Pitch angle** ( $\phi$ )
 
 Using two controllers:
 
@@ -41,9 +41,7 @@ Using two controllers:
 ### 🔹 **2. Linear Quadratic Regulator (LQR)**
 
 * Full-state feedback:
-  [
-  u = -K(x - x_{\text{ref}})
-  ]
+  $$u = -K(x - x_{\text{ref}})$$
 * Smooth, well-damped, fast settling
 * Significantly better than PD for all performance metrics
 
