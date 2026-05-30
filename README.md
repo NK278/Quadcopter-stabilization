@@ -125,9 +125,6 @@ lqr_ani       % generate animation
 
 ## 🎥 Animations (PD vs LQR)
 
-If you'd like I can convert your `.mp4` into **GIFs** for GitHub display.
-
-For now:
 
 * `quad_anim_pd.mp4` → PD Behavior
 * `quad_anim_lqr.mp4` → LQR Behavior
